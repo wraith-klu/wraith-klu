@@ -32,7 +32,7 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
 <p align="center">
   <img src="https://img.shields.io/badge/LLM%20Cost%20Saved-65%25-F78166?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Code%20Smells%20Detected-15%2B-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Live%20Projects-2-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/Live%20Projects-12-00D9FF?style=for-the-badge&labelColor=0D1117"/>
   <img src="https://img.shields.io/badge/Azure%20AI-Certified-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
