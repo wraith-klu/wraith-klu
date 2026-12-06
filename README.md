@@ -19,9 +19,7 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
   <a href="https://drive.google.com/file/d/1oG1ZtG3Fyo2IZh-PrME9CiIS7-AEFqWX/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-00D9FF?style=for-the-badge&logo=googledrive&logoColor=black"/></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## 📌 By the Numbers
 
@@ -38,6 +36,8 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
   <img src="https://img.shields.io/badge/Azure%20AI-Certified-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
+---
+
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science & Engineering (AI-Driven Language Technology) at KL University, **CGPA 9.61 / 10**, graduating May 2027
@@ -47,9 +47,7 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
 - 💻 500+ DSA problems solved across LeetCode, HackerRank, CodeChef and Codeforces
 - 📍 Open to AI/ML Engineer, Backend and Software Engineering roles
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## 🛠 Tech Stack
 
@@ -92,7 +90,7 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/>
-      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
     </td>
   </tr>
   <tr>
@@ -108,9 +106,7 @@ AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL Un
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## ⭐ Featured Projects
 
@@ -184,9 +180,7 @@ flowchart LR
     classDef out fill:#2EA043,stroke:#2EA043,color:#ffffff
 ```
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## 💼 Experience
 
@@ -203,9 +197,7 @@ flowchart LR
 - Improved cross-validation metrics by 15% using SageMaker Hyperparameter Tuning and k-fold cross-validation
 - Containerized and published model endpoints with TensorFlow, Scikit-learn and Pandas, with automated performance logging
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## 🏆 Achievements
 
@@ -214,9 +206,7 @@ flowchart LR
 - ☁️ **Certified:** Microsoft Azure AI Apps and Agents Developer Associate (Aug 2026)
 - 🏏 Represented the Lucknow District U-19 Cricket Team (2022–2024)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" width="100%"/>
-</p>
+---
 
 ## 📊 GitHub Statistics
 
@@ -230,11 +220,6 @@ flowchart LR
 </p>
 
 <p align="center">
-  <a href="https://github.com/wraith-klu/RigelAI"><img width="48%" src="https://github-readme-stats-dusky-seven-87.vercel.app/api/pin/?username=Wraith-klu&repo=RigelAI&theme=tokyonight&hide_border=true&title_color=00D9FF&icon_color=7C3AED"/></a>
-  <a href="https://github.com/wraith-klu/toxiguard-ai"><img width="48%" src="https://github-readme-stats-dusky-seven-87.vercel.app/api/pin/?username=Wraith-klu&repo=toxiguard-ai&theme=tokyonight&hide_border=true&title_color=00D9FF&icon_color=7C3AED"/></a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wraith-klu/Wraith-klu/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wraith-klu/Wraith-klu/output/github-contribution-grid-snake.svg">
@@ -242,9 +227,7 @@ flowchart LR
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-</p>
+---
 
 <div align="center">
 
