@@ -1,113 +1,87 @@
-<!-- ============ HEADER BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Saurabh%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Backend%20Developer&descAlignY=58&descSize=20" width="100%" alt="header banner"/>
+  <img src="https://raw.githubusercontent.com/chiraag-kakar/chiraag-kakar/master/hadder.gif" width="280px" alt="welcome gif">
+</p>
+
+<h1 align="center">Hi, I'm Saurabh Yadav</h1>
+
+<h3 align="center">
+AI/ML Engineer &nbsp;•&nbsp; Backend Developer &nbsp;•&nbsp; CSE '27 @ KL University
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications;FastAPI+%7C+Machine+Learning+%7C+LLMs;Always+Learning+Something+New" alt="typing animation"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=50&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;FastAPI+%7C+Machine+Learning+%7C+LLMs+%E2%9A%A1;500%2B+DSA+Problems+Solved+%F0%9F%92%BB;Always+Learning+Something+New+%F0%9F%9A%80" alt="typing animation"/>
+  <a href="https://linkedin.com/in/wraithklu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://wraithklu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=white"/></a>
+  <a href="mailto:saurabhklu.ai@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://drive.google.com/file/d/12zGD9smajigMgVAm2qntLS07urHR9GZt/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-00D9FF?style=flat-square&logo=googledrive&logoColor=black"/></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CSE%20'27-KL%20University-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%26%20Backend%20Roles-00D9FF?style=for-the-badge&logo=rocket&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Status-Building%20%F0%9F%94%A5-FF4D6D?style=for-the-badge"/>
-</p>
+<br>
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/12zGD9smajigMgVAm2qntLS07urHR9GZt/view?usp=sharing">
-    <img src="https://img.shields.io/badge/📄%20View%20Resume-0E75B6?style=for-the-badge"/>
-  </a>
-  <a href="https://wraithklu.vercel.app">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:saurabhklu.ai@gmail.com">
-    <img src="https://img.shields.io/badge/✉️%20Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+## About Me
 
----
+- 🎓 B.Tech CSE (AI-Driven Language Technology) at KL University, graduating 2027
+- 🤖 Focused on AI, Machine Learning and Large Language Models
+- ⚡ Backend development with FastAPI and Spring Boot
+- 💻 500+ DSA problems solved
+- 📍 Open to AI/ML Engineer, Backend and Software Engineering roles
 
-<h2 align="center">🚀 About Me</h2>
+<br>
+
+## Tech Stack
 
 <table align="center">
-<tr>
-<td>
-
-```yaml
-name:      Saurabh Yadav
-education: B.Tech CSE (AI-Driven Language Technology)
-college:   KL University  |  Batch 2027
-focus:     [AI, Machine Learning, LLMs]
-backend:   [FastAPI, Spring Boot]
-dsa:       500+ problems solved
-looking_for:
-  - AI/ML Engineer
-  - Backend Developer
-  - Software Engineer
-motto:     "Building intelligent systems. Shipping real products."
-```
-
-</td>
-</tr>
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=tensorflow,pytorch" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,spring" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,vscode" /></td>
+  </tr>
 </table>
 
----
+<br>
 
-<h2 align="center">🛠 Tech Stack</h2>
+## Featured Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,fastapi,spring,react,mysql,postgres,docker,aws,git,github,tensorflow,pytorch,linux,vscode&perline=8" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-</p>
-
----
-
-<h2 align="center">⭐ Featured Projects</h2>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Rigel AI
-*AI-powered code analysis platform using AST, Machine Learning & LLMs.*
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/OpenRouter-7C3AED?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ ToxiGuard AI
-*Real-time toxicity detection platform with NLP, ML and a Chrome Extension.*
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Rigel AI</h3>
+      <p>AI-powered code analysis platform using AST, Machine Learning and LLMs.</p>
+      <p><b>Tech:</b> Python • FastAPI • React • OpenRouter</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ToxiGuard AI</h3>
+      <p>Real-time toxicity detection platform with NLP, ML and a Chrome Extension.</p>
+      <p><b>Tech:</b> FastAPI • React • Scikit-Learn • Python</p>
+    </td>
+  </tr>
 </table>
 
----
+<br>
 
-<h2 align="center">📊 GitHub Statistics</h2>
+## GitHub Statistics
 
 <p align="center">
   <img height="190em" src="https://github-readme-stats-dusky-seven-87.vercel.app/api?username=Wraith-klu&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true"/>
@@ -118,16 +92,12 @@ motto:     "Building intelligent systems. Shipping real products."
   <img width="70%" src="https://streak-stats.demolab.com?user=Wraith-klu&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Wraith-klu&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%"/>
-</p>
+<br>
 
----
-
-<h2 align="center">📈 Contribution Graph</h2>
+## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wraith-klu&theme=tokyo-night&hide_border=true&area=true&color=00D9FF&line=7C3AED&point=FF4D6D" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wraith-klu&theme=tokyo-night&hide_border=true" width="100%"/>
 </p>
 
 <p align="center">
@@ -138,24 +108,12 @@ motto:     "Building intelligent systems. Shipping real products."
   </picture>
 </p>
 
----
+<br>
 
-<h2 align="center">🌐 Connect With Me</h2>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/wraithklu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Wraith-klu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://wraithklu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:saurabhklu.ai@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+### Building Intelligent Systems. Shipping Real Products.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Wraith-klu&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=Wraith-klu&style=flat-square&color=0e75b6&label=Profile+Views"/>
 
-<h3 align="center">🚀 Building Intelligent Systems. Shipping Real Products.</h3>
-
-<!-- ============ FOOTER WAVE ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
-</p>
+</div>
